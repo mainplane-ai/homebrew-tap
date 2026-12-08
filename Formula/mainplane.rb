@@ -1,28 +1,28 @@
 class Mainplane < Formula
   desc "Open-source agent ecosystem across all your computers, browsers and files"
   homepage "https://mainplane.ai"
-  version "0.6.6"
+  version "0.6.7"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://dl.mainplane.ai/v#{version}/mainplane-darwin-arm64"
-      sha256 "e5890abea09798be76d7eb2125e720ac777a586c6221b560a113c4ca593a2b92"
+      sha256 "2ea5939cca344707f263cc953decefb07e798525248d16de8f71047508cbe9e2"
     end
     on_intel do
       url "https://dl.mainplane.ai/v#{version}/mainplane-darwin-amd64"
-      sha256 "6c246f3ccde06a612dd53968166da1f5203351120dedeb651a29dfd3a61cbfde"
+      sha256 "4120aee6cc225ae68afd9f998f7e8d6bd1c7ae2b0fad727e77c113f1e7b68b06"
     end
   end
 
   on_linux do
     on_arm do
       url "https://dl.mainplane.ai/v#{version}/mainplane-linux-arm64"
-      sha256 "207cff93e99a561158b0b7f26f14606cad527654c5eb64cab728191b6296b526"
+      sha256 "4a2e67ec8ffc57a6eea941489b4afc5038507747b67542e0032bbeee90199faf"
     end
     on_intel do
       url "https://dl.mainplane.ai/v#{version}/mainplane-linux-amd64"
-      sha256 "28d032e07be3f37a79d3e8f034c3db4248ec0bd26fb09270c963cd7fbf77f4d7"
+      sha256 "471b002e2faacba7a6d1128bee3bf3f7389d6596c0d4a51c1388627edf2d7897"
     end
   end
 
